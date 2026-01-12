@@ -1,0 +1,8 @@
+# requirements.txt
+
+fastapi
+uvicorn[standard]
+google-generativeai
+requests
+websockets
+python-dotenv
